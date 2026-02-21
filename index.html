@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rinia e Tiranës</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background-color: rgba(0,0,0,0.3);
+}
+
+h1 {
+    margin: 0;
+}
+
+section {
+    padding: 20px;
+    margin: 20px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 15px;
+}
+
+img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+    display: block;
+    margin: 15px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: rgba(0,0,0,0.4);
+}
+
+button {
+    background-color: #ffcc00;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: orange;
+}
+
+input {
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    margin: 5px 0;
+    width: 100%;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(0,0,0,0.3);
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Rinia e Tiranës</h1>
+<p>Një faqe web e krijuar për projekt shkollor</p>
+</header>
+
+<section>
+<h2>Vende të Bukura në Tiranë</h2>
+
+<ul>
+<li>Sheshi Skënderbej</li>
+<li>Liqeni Artificial</li>
+<li>Blloku</li>
+<li>Mali i Dajtit</li>
+</ul>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Skanderbeg_Square_Tirana_2018.jpg" alt="Tirana">
+</section>
+
+<section>
+<h2>Aktivitete për të Rinjtë</h2>
+
+<table>
+<tr>
+<th>Aktiviteti</th>
+<th>Vendndodhja</th>
+<th>Orari</th>
+</tr>
+
+<tr>
+<td>Sport</td>
+<td>Liqeni</td>
+<td>08:00 - 10:00</td>
+</tr>
+
+<tr>
+<td>Kino</td>
+<td>Qendër</td>
+<td>18:00 - 20:00</td>
+</tr>
+
+<tr>
+<td>Studim në grup</td>
+<td>Biblioteka</td>
+<td>16:00 - 18:00</td>
+</tr>
+</table>
+</section>
+
+<section>
+<h2>Na Kontakto</h2>
+
+<form onsubmit="ktheMesazh(event)">
+<label>Emri:</label>
+<input type="text" id="emri" required>
+
+<label>Mosha:</label>
+<input type="number" id="mosha" required>
+
+<button type="submit">Dërgo</button>
+</form>
+
+<p id="mesazhi"></p>
+</section>
+
+<footer>
+<p>© 2026 Projekt nga Noemi</p>
+</footer>
+
+<script>
+function ktheMesazh(event) {
+    event.preventDefault();
+    
+    var emri = document.getElementById("emri").value;
+    var mosha = document.getElementById("mosha").value;
+
+    document.getElementById("mesazhi").innerHTML =
+        "Faleminderit " + emri + "! Ju jeni " + mosha + " vjeç. Mesazhi u dërgua me sukses!";
+}
+</script>
+
+</body>
+</html>
